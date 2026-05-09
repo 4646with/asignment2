@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学业预警智能问答系统</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <div class="container glass-panel">
+        <header>
+            <h1>学业预警小助手</h1>
+            <p>基于 LangChain 与 RAG 的课程作业演示系统</p>
+        </header>
+
+        <div class="chat-box" id="chat-box">
+            <div class="message system">
+                <div class="avatar">AI</div>
+                <div class="content">
+                    你好，我是学业预警知识问答助手。你可以直接提问，例如：
+                    <br><br>
+                    1. 什么情况下会收到黄色预警？
+                    <br>
+                    2. 红色预警的条件是什么？
+                    <br>
+                    3. 学业预警工作由谁负责？
+                </div>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="输入你的问题..." autocomplete="off">
+            <button id="send-btn" aria-label="发送">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

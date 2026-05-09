@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-text-splitters
+pypdf
+rank_bm25
